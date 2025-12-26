@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>إضافة منشور جديد</title>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>إضافة منشور جديد</h2>
+            <form id="add-post-form">
+                <div class="form-group">
+                    <label for="title">عنوان المنشور:</label>
+                    <input type="text" id="title" placeholder="أدخل عنوان المنشور هنا..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="body">نص المنشور:</label>
+                    <textarea id="body" rows="6" placeholder="اكتب محتوى المنشور هنا..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-select">اختر كاتب المنشور (User):</label>
+                    <select id="user-select" required>
+                        <option value="">جاري تحميل المستخدمين...</option>
+                    </select>
+                </div>
+
+                <div style="margin-top: 20px;">
+                    <button type="submit" class="btn btn-primary">إرسال المنشور</button>
+                    <a href="./posts.html" class="btn btn-secondary">إلغاء والعودة</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./assets/js/add-post.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>تعديل المنشور</title>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>تعديل بيانات المنشور</h2>
+            <form id="edit-form">
+                <div class="form-group">
+                    <label>عنوان المنشور الجديد:</label>
+                    <input type="text" id="edit-title" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>نص المنشور الجديد:</label>
+                    <textarea id="edit-body" rows="6" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>تغيير كاتب المنشور (اختياري):</label>
+                    <select id="edit-user-select" required>
+                        </select>
+                </div>
+
+                <div style="margin-top: 20px;">
+                    <button type="submit" class="btn btn-success">حفظ التغييرات</button>
+                    <a id="cancel-btn" href="./posts.html" class="btn btn-secondary">إلغاء</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./assets/js/edit-post.js"></script>
+</body>
+</html>
